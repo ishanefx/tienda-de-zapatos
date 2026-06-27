@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA ATELIER | Calzado Premium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="nav-header">
+        <nav class="nav-contenedor">
+            <a href="#inicio" class="nav-logo">
+                <span class="logo-titulo">AURA</span>
+                <small class="logo-sub">ATELIER</small>
+            </a>
+            
+            <button type="button" class="nav-menu-btn">
+                <span>Menú</span>
+            </button>
+            
+            <div>
+                <ul class="nav-enlaces">
+                    <li><a href="#inicio" class="nav-link nav-link-activo">INICIO</a></li>
+                    <li><a href="#colecciones" class="nav-link">COLECCIONES</a></li>
+                    <li><a href="#atelier" class="nav-link">ATELIER</a></li>
+                    <li><a href="#firma" class="nav-link">NUESTRA FIRMA</a></li>
+                </ul>
+            </div>
+            
+            <div class="nav-bolsa-contenedor">
+                <a href="#">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="square">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="badge-bolsa">0</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-seccion">
+            <div class="contenedor hero-contenido">
+                <span class="etiqueta-dorada">Hecho a mano en Florencia</span>
+                <h1 class="hero-titulo-blanco">La Expresión Suprema</h1>
+                <h2 class="hero-titulo-dorado">Del Calzado Premium</h2>
+                <p class="texto-descriptivo">
+                    Moldeados de forma única con patinados artesanales, herrajes de oro y cueros de procedencia consular. Zapatos diseñados para coleccionar y dominar cada paso.
+                </p>
+                <button class="btn-principal">Adquirir Colección</button>
+            </div>
+        </section>
+
+        <section class="seccion-padding contenedor">
+            <span class="etiqueta-dorada">LÍNEAS EXCLUSIVAS</span>
+            <h2 class="titulo-seccion">COLECCIONES DE TEMPORADA</h2>
+
+            <div class="grid-3-columnas">
+                <article class="tarjeta-linea">
+                    <h3>CABALLEROS</h3>
+                    <a href="#colecciones" class="link-dorado">Explorar Calzado &rarr;</a>
+                </article>
+                <article class="tarjeta-linea">
+                    <h3>DAMAS</h3>
+                    <a href="#colecciones" class="link-dorado">Explorar Calzado &rarr;</a>
+                </article>
+                <article class="tarjeta-linea">
+                    <h3>EDICIÓN LIMITADA</h3>
+                    <a href="#colecciones" class="link-dorado">Explorar Calzado &rarr;</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="colecciones" class="seccion-padding seccion-fondo-oscuro">
+            <div class="contenedor">
+                <span class="etiqueta-dorada">NUESTRO ATELIER</span>
+                <h2 class="titulo-seccion">PIEZAS SINGULARES EN VENTA</h2>
+                
+                <div class="filtros-botones">
+                    <button class="btn-filtro btn-filtro-activo">VER TODOS</button>
+                    <button class="btn-filtro">CABALLEROS</button>
+                    <button class="btn-filtro">DAMA</button>
+                </div>
+
+                <div class="grid-4-columnas">
+                    <article class="tarjeta-producto">
+                        <p class="producto-etiqueta">EXCLUSIVO</p>
+                        <h3 class="producto-titulo">FLORENTINE CALFSKIN</h3>
+                        <p class="producto-precio">S/. 1,250</p>
+                        <ul class="producto-detalles">
+                            <li>Becerro Italiano</li>
+                            <li>Costura Goodyear</li>
+                            <li>Pátina Ocre</li>
+                        </ul>
+                        <button class="btn-secundario">AÑADIR A BOLSA</button>
+                    </article>
+
+                    <article class="tarjeta-producto">
+                        <p class="producto-etiqueta">EDICIÓN ÚNICA</p>
+                        <h3 class="producto-titulo">VELVET AMOUR</h3>
+                        <p class="producto-precio">S/. 1,850</p>
+                        <ul class="producto-detalles">
+                            <li>Terciopelo de Seda</li>
+                            <li>Tacón Bañado Oro</li>
+                            <li>Tacón 10 cm</li>
+                        </ul>
+                        <button class="btn-secundario">AÑADIR A BOLSA</button>
+                    </article>
+
+                    <article class="tarjeta-producto">
+                        <p class="producto-etiqueta">EDICIÓN LIMITADA</p>
+                        <h3 class="producto-titulo">MONARCH MOCCASIN</h3>
+                        <p class="producto-precio">S/. 980</p>
+                        <ul class="producto-detalles">
+                            <li>Cuero Napa Grabado</li>
+                            <li>Herraje Latón Macizo</li>
+                            <li>Suela Confort</li>
+                        </ul>
+                        <button class="btn-secundario">AÑADIR A BOLSA</button>
+                    </article>
+
+                    <article class="tarjeta-producto">
+                        <p class="producto-etiqueta">NUEVO LANZAMIENTO</p>
+                        <h3 class="producto-titulo">SIENA SUEDE</h3>
+                        <p class="producto-precio">S/. 1,420</p>
+                        <ul class="producto-detalles">
+                            <li>Ante Encerado</li>
+                            <li>Puntal Cuadrado</li>
+                            <li>Hecho en Florencia</li>
+                        </ul>
+                        <button class="btn-secundario">AÑADIR A BOLSA</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="atelier" class="seccion-padding contenedor">
+            <div class="grid-2-columnas">
+                <div class="atelier-caja-anos">
+                    <h3>30+ AÑOS</h3>
+                    <p>DE MAESTRÍA</p>
+                </div>
+                
+                <div>
+                    <span class="etiqueta-dorada">VALORES DE MARCA</span>
+                    <h2 class="titulo-seccion" style="margin-bottom: 2rem;">LEGADO Y TRADICIÓN DE HILO DE ORO</h2>
+                    <p class="texto-descriptivo">
+                        Cada par de calzados es confeccionado por un maestro zapatero florentino. Dedicamos un promedio de 48 horas de moldeado a mano a cada silueta, utilizando hormas de madera noble y pátinas de tintes vegetales aplicadas capa por capa para asegurar que no existan dos pares idénticos en el mundo.
+                    </p>
+                    <blockquote class="cita-destacada">
+                        "NO DISEÑAMOS CALZADO PARA SEGUIR TENDENCIAS DE TEMPORADA; ESCULPIMOS RELIQUIAS ATEMPORALES PENSADAS PARA DURAR GENERACIONES."
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="firma" class="footer-seccion">
+        <div class="contenedor">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h2>AURA</h2>
+                    <p style="color: var(--color-dorado); font-size: 0.7rem; letter-spacing: 5px; font-weight: 600; margin-top: 0;">ATELIER</p>
+                    <p>
+                        Vanguardia, herencia florentina y confort absoluto. Diseñamos piezas que redefinen el coleccionismo.
+                    </p>
+                </div>
+                
+                <div class="footer-columna">
+                    <h3>ATELIER</h3>
+                    <ul>
+                        <li><a href="#inicio">Portada Inicial</a></li>
+                        <li><a href="#colecciones">Líneas de Diseño</a></li>
+                        <li><a href="#colecciones">Colecciones</a></li>
+                        <li><a href="#firma">Nuestra Firma</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-columna">
+                    <h3>ATENCIÓN PRIVADA</h3>
+                    <address>
+                        <p>Via de' Tornabuoni 15, 50123 Firenze, Italia</p>
+                        <p>+51 987 654 321 / +39 055 2468</p>
+                        <p>contacto@auraatelier.com</p>
+                    </address>
+                </div>
+            </div>
+            
+            <div class="footer-copyright">
+                <p>
+                    ©️ 2026 AURA ATELIER. Todos los derechos reservados. Desarrollado bajo estándares estéticos de exclusividad.
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
